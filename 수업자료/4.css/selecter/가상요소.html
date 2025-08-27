@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=, initial-scale=1.0">
+    <title>가상요소</title>
+
+    <style>
+        body>div{display: block; height: 30px; width: 100px;}
+        body>div::before{
+            content: 'new';position:absolute;top: 0;left: 0 ;color: red;text-transform: uppercase;
+        }
+        body>div::after{content:"sale!"; background-color: tomato;margin: 0px; border-radius: 5px; color: aliceblue; padding: 0 5px; position:absolute;}
+        
+        ul,li {list-style: none;float: left;}
+        li::after{content: '|'; margin: 10px;}
+        li:last-child::after{content: "";}
+
+        .imgbox{width: 400px;height: 600px; position: relative; overflow:hidden;float: left;}
+        .imgbox::after{content: "";position: absolute;top: 0; left: 0; width: 100%; height: 100%;background: #fff; opacity: 0;}
+    
+    </style>
+
+
+</head>
+
+
+
+<body>
+    <div>토마토</div>
+    <section style="height: 80px;">
+        <ul>
+            <li>로그인</li>
+            <li>회원가입</li>
+            <li>마이페이지</li>
+            <li>사이트맵</li>
+        </ul>
+    </section>
+
+   
+    <footer>
+        <div class="imgbox">
+            <img src="https://previews.123rf.com/images/julos/julos1607/julos160716745/78662381-grinning-giraffe-character.jpg" alt="기린">
+        </div>
+        <p>나는 기린</p>
+    </footer>
+
+</body>
+
+
+</html>

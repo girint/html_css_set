@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>position property</title>
+    <style>
+        .box {
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            color: white;
+            display: inline-block;
+        }
+
+        #two {
+            position: relative;
+            background-color: blue;
+            top: 20px;
+            left: 0px;
+            margin: 20px;
+        }
+    </style>
+
+</head>
+
+<!-- 포지션 기본옵션 
+static -> 찐따같은 친구임 그냥 줏대 없음
+absolute -> 절대좌표 -->
+
+
+<body>
+    <div class="box">one</div>
+    <div class="box" id="two">two</div>
+    <div class="box">three</div>
+    <div class="box">four</div>
+</body>
+
+</html>

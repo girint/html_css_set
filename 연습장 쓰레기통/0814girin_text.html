@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <title>text</title>
+        <style>
+            /* css설정하는 방법입니다 */
+            .cute_select{width: 200px;height: 40px;font-size: 16px;background-color: aqua;color: blue;border-radius: 8px;}
+        </style>
+        
+    </head>
+    
+    <body>
+        <p><a href="../연습장 쓰레기통/menu.html">메뉴로</a></p>
+        <div><ul>
+            <li><a href="#input">기본박스</a></li>
+            <li><a href="#select">드롭박스</a></li>
+            <li><a href="#fieldset">필드박스</a></li>
+        </ul></div>
+        
+        <form id="input" action="/action_page.php" method="get">
+            <!-- 속성설명
+            input에서의 type은 굉장히 많으니 잘 보도록
+            name 이 같아야지 다중 선택편함
+            value는 말 그대로 기본값
+            maxlength 글자수 제한 -->
+            
+            <div>이름:<input type="text" name="fname" value="" maxlength="4"</div>
+            성 : <input type="text" name="lname" value="홍"><br>
+
+            <!-- submit은 전송 다른 서버로 전송해주는 느낌으로 기본값이 없으면 제출로뜸> -->
+             <input type="submit" value="Submit"><br><br>
+             
+             
+             <!-- input텍스트타입은 글자수 20이하 제한
+             textarea 사용하면 제한 없음 -->
+             <textarea rows="4" cols="50">여기에 입력</textarea>
+
+             <!-- 버튼은 속성이 3개 button submit reset 
+             오로지 자바스크립트 구현을 위해 존재하는 느낌 -->
+            <button type="reset">삭제</button>
+
+
+        </form>
+
+
+        <form id="select">
+            <p>너가 좋아하는 차는?</p>
+            <!-- select는 드롭다운 방식의 선택형 박스 -->
+            <select class="cute_select">
+                <option value="a">볼보</option>
+                <option value="a">산타페</option>
+                <option value="a">벤츠</option>
+                <option value="a">프라다</option>
+            </select>
+            <br><br>
+
+
+            <div><p>여러가지 중에서 선택해봐</p></div>
+            <!-- multiple size를 이용하면 드롭다운 선택개수를 정할수 있음
+             오류의 이유는 내가 custom 사이즈를 고정박는 바람에 생김 -->
+            <select class="cute_select" name="color" multiple size="3">
+                <option value="a">볼보</option>
+                <option value="a">산타페</option>
+                <option value="a">벤츠</option>
+                <option value="a">프라다</option>
+            </select>
+            <br><br>
+            <!-- select 도 그룹화 시킬수 있는데 이건 따로 구현시키진 않겠다  -->
+            <a href="../수업자료/3_form/7_optgroup.html">그룹 묶는법</a>
+            <br>
+        </form>
+
+
+        <form id="fieldset">
+            <!-- 굉장히 좋은 기능중 하나 원하는 부분을 묶어서 보여준다 -->
+            <fieldset style="width: 50ex;height: 15ex;">
+                <legend>구분짓기</legend><!--제목 주석 같은 느낌-->
+                Name: <input type="text"><br>
+                Email: <input type="text"><br>
+                <input type="submit">
+            </fieldset>
+
+            <fieldset name="sub2" style="width: 50ex;height: 15ex;">
+                <legend>구분짓기</legend>
+                나는 바봅낭ㄴㅁ안ㅁ안ㅁ
+            </fieldset>
+            <br>
+        </form>
+    </body>
+
+
+    <body>
+        <>
+            타입이 radio 여러가지 중에서 선택하는 경우<br>
+            <!-- 네임이 같아야지 하나만 선택이된다 만약에 네임이 다르면 복수전택이 되버린다 -->
+            <input type="radio" name="gender" value="man" checked>남자<br>
+            <input type="radio" name="gender"  value="women" >여자<br>
+            <input type="radio" name="gender" value="alien" >외계인<br>
+            <input type="submit" value="Submit"><br><br>
+            
+            타입이 checkbox 여러가지를 선택하는 경우<br>
+            <input type="checkbox" name="gender" value="man" checked>남자<br>
+            <input type="checkbox" name="gender"  value="women" >여자<br>
+            <input type="checkbox" name="gender" value="alien">외계인<br>
+            <input type="submit" value="Submit"><br>
+
+            <br>여기서 문제가 뭐냐 굳이 동그라미 박스를 눌러야하는 경우가 생긴다
+            <br>우린 그럴때 라벨 기능을 사용해주면 된다
+            <br>예시 하나만 보여주고 남기겠다.<br>
+            <input type="radio" name="gender" id="male" value="male">
+            <label for="male">남자</label><br> 
+            <a href="/수업자료/3_form/11_label.html">3-11자료</a><br>
+
+            <br><br>input의 보조기능 3가지
+            <!-- autofocus  폼의 위치에 마우스 커서가  자동으로 표시
+                required 항목을 채우지 않으면 제출되지 않음
+                placeholder ="" 어떤 항목을 써야하는지 힌트를 주는 기능    -->
+            <br>예시<br>
+            <input type="text" name="nickname" autofocus required placeholder="별명을 입력하세요"><br><br>
+
+            음량표시하는 것 같은것도 존재함<br>
+            <input type="range" min="0" max="100"><br><br>
+
+
+
+        </form> 
+    </body>
+</html>

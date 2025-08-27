@@ -1,0 +1,58 @@
+*{margin: 0;padding: 0;box-sizing: border-box;}
+ul, ol{list-style-type: none;}
+a{text-decoration: none;color: #333;font-weight: bold;}
+ul{padding-left: 200px;}
+li{float: left;padding: 0 25px 0 25px}
+li:hover{background-color: lightcyan;}
+h2{font-style: 궁서;font-size: 20px;line-height:20px;}
+
+header, #slider, section, footer{width: 1100px; margin: 0 auto}
+
+header{height: 100px;}
+#logo{width: 130px;height: 70px;float: left; margin: 15px 10px;}
+nav{width: 740px; height: 30px; float:left;margin: 35px 0px 35px 200px;}
+
+#slider{ height: 450px;}
+
+section{ height: 280px;}
+article{width: 340px;height: 145px; margin:70px 8px 65px 8px;float: left;}
+article img {float: left; margin-right:10px;}
+.icon{width:  30%;height: 75px ;margin-left:10px; float: left; text-align: center;}
+.icon img{margin:0 23.5px; text-align: center; float: none;}
+
+footer{height: 100px;margin: auto;}
+footer img {margin: 15px 20px 0 0; float: left;} 
+footer p{margin: 35px 20px 0 0; float:right;}
+
+
+
+
+.slideshow{position: relative;
+width: 170px; height: 115px;
+overflow: hidden;}
+
+.slideshow img{
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    opacity: 0;
+    animation: fade 5s infinite;
+    transition: opacity 1s ease-in-out;
+}
+
+
+.slideshow img:nth-child(1){
+    animation-delay: 1ms;
+}
+.slideshow img:nth-child(2){
+    animation-delay: 2s;
+}
+
+@keyframes fade{
+    0% {opacity: 0;}
+    25% {opacity: 0S;}
+    50% {opacity: 0;}
+    100% {opacity: 0;}
+}
