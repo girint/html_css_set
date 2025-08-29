@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+
+
+<body>
+    <h1>자바스크립트의 수행 결과 출력</h1>
+    <hr>
+    <script> //출력창 //javascript
+        //window.alert("(1)경고창에 출력");
+        console.log("(2)자바스크림트 콘솔에 출력");
+        document.write("(3)도규먼트 영역에 출력");
+    </script>
+    <h2>자바스크립트를 재미있게 학습합시다(^^)</h2>
+
+
+    <script> //변수선언 연습
+        var box;
+        box =100;
+
+        box=30;
+        document.write(box);
+    </script>
+
+    <hr>
+
+    <script> //문자데이터
+        var s= 'javascript';
+        var num ='100';
+        var tag ="<h1>string<h1>";
+
+        document.write(s);
+        document.write(num);
+        document.write(typeof num);
+        document.write(tag);
+
+    </script>
+
+    <hr>
+
+    <script> //숫자데이터
+        var n=100;
+        var n1=Number('500') //숫자데이터로 변환
+        //parseInt 로 바꿔도 됨
+
+
+        document.write(n);
+        document.write(n1);
+        document.write(typeof n1);
+    </script>
+
+
+
+    <hr>
+
+    <script> //논리연산자
+        var tr = true;
+        var fa = 10>=100;
+        var k = Boolean("hello"); //true를 반환하고 변수k에 저장합니다.
+        var m = Boolean(0); //flase를 반환하고 변수 m에 저장합니다.
+        var h = Boolean("홍길동"); //true를 반환하고 변수h에 저장합니다.
+
+ 
+
+        document.write(tr, '<br>');
+        document.write(fa, '<br>');
+        document.write(k, '<br>');
+        document.write(m, '<br>');
+        document.write(h, '<br>');
+
+    </script>
+
+
+    <script>
+        var age =window.prompt("나이 입력해라","0");
+
+        if(age>=20){
+            document.write("성인");}
+        else{document.write("잼민이");}
+    </script>
+
+
+
+    <script> //문자열로 태그입력
+        var te ='<table border="1">';
+        te+='<tr>';
+        te+='<td>1</td><td>2</td><td>3</td>';
+        te+="<tr>";
+        te+="</table>";
+        
+        document.write(te);
+    </script>
+</body>
+
+
+</html>

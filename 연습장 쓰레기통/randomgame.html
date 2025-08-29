@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        *{margin: 0;padding: 0;box-sizing: border-box;}
+        .setup{width: 80%;}
+        ul,ol,li{list-style: none;}
+        .art1{height: 100%;margin: 0 auto;;border-color: aquamarine;background-color: beige;}
+
+        .art1> h2{margin:10px 0;text-align: center;font-size: 20px; background-color: rgb(240, 165, 74);}
+        .art1 li{margin: 10px auto;width:10%;}
+        .art1 button{margin: 20px 0 0 50px;width: 50px;height: 25px;background-color: rgba(184, 105, 9, 0.753);color: rgb(184, 217, 247);}
+        .art1 button:hover{background-color: brown;}
+    </style>
+</head>
+<body>
+    
+    <article class="art1 setup">
+        <h2>과일고르기 랜덤게임</h2>
+        <ul>
+            <li id="apple">사과</li>
+            <li id="apple">딸기</li>
+            <li id="apple">자몽</li>
+            <li id="apple">포도</li>
+
+
+            <!-- <img src="https://img.hankyung.com/photo/202403/AA.36104679.1.jpg" alt="사과">
+            <img src="https://elandgroup-s3-prd.s3.ap-northeast-2.amazonaws.com/Support/Notice/20221122145010811001.JPG" alt="딸기">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtYXOiuOPFimMepQFWt6-d4IYd0TrHuxJ1aw&s" alt="자몽">
+            <img src="https://m.health.chosun.com/site/data/img_dir/2022/09/06/2022090602057_0.jpg" alt="포도"> -->
+
+
+
+
+        </ul>
+
+        <button id="btn1" onclick="fun1()">시작</button>    
+        <button id="btn2" onclick="fun2()">끝</button>
+        <p id="prt1"></p>
+    </article>
+</script>
+
+
+   
+
+    <script>
+        var max =4;
+        var ran1= Math.floor(Math.random()*max);
+
+        function fun1(){
+            document.getElementsByTagName('li')[ran1].style.color='red';
+            // document.getElementById('prt1').innerHTML="축하합니다 ㅎㅎ";
+            if(ran1==0){document.getElementById('prt1').innerHTML="축하합니다 사과 먹";}
+            if(ran1==1){document.getElementById('prt1').innerHTML="축하합니다 딸기 먹";}
+            if(ran1==2){document.getElementById('prt1').innerHTML="축하합니다 자몽 먹";}
+            if(ran1==3){document.getElementById('prt1').innerHTML="축하합니다 포도 먹";}
+
+
+
+        };
+        function fun2(){
+            document.getElementsByTagName('li')[ran1].style.color='black'
+            document.getElementById('prt1').innerHTML="";
+            ran1= Math.floor(Math.random()*max);
+        };
+
+    </script>
+    
+</body>
+</html>

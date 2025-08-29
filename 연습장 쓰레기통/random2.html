@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{margin: 0;padding: 0;box-sizing: border-box;}
+        .setup{width: 80%;}
+        ul,ol,li{list-style: none;padding: 0;}
+        .art1{height: 100%;margin: 0 auto;border-color: aquamarine;background-color: beige;}
+
+        .art1> h2{
+            margin:10px 0;
+            text-align: center;
+            font-size: 20px;
+            background-color: rgb(240, 165, 74);
+        }
+        .art1 ul{
+            width: 100%;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .art1 li{
+            display: flex;
+            align-items: center;
+            justify-content: space-between; /* 좌우 균등 배치 */
+            width: 60%;             /* 리스트 크기 조정 */
+            max-width: 400px;       /* 너무 커지지 않도록 제한 */
+            margin: 10px 0;
+            padding: 5px 10px;
+            background-color: #fff3e0;
+            border-radius: 10px;
+            font-size: 18px;
+            font-weight: bold;
+        }
+        .fruit-name{
+            flex: 1;                 /* 이름이 가운데 정렬되도록 */
+            text-align: center;
+        }
+        .art1 li img{
+            width: 50px;            /* 이미지 크기 일정 */
+            height: 50px;
+            object-fit: cover;
+            border-radius: 8px;
+            opacity: 0;
+        }
+        .art1 button{
+            margin: 20px 10px;
+            width: 60px;
+            height: 30px;
+            background-color: rgba(184, 105, 9, 0.753);
+            color: rgb(184, 217, 247);
+            border: none;
+            border-radius: 5px;
+        }
+        .art1 button:hover{background-color: brown;}
+    </style>
+</head>
+<body>
+    <article class="art1 setup">
+        <h2>과일고르기 랜덤게임</h2>
+        <ul>
+            <li>
+                <img src="https://img.hankyung.com/photo/202403/AA.36104679.1.jpg" alt="사과" id="aap1">
+                <span class="fruit-name">사과</span>
+                <img src="https://img.hankyung.com/photo/202403/AA.36104679.1.jpg" alt="사과" id="aap2">
+            </li>
+            <li>
+                <img src="https://elandgroup-s3-prd.s3.ap-northeast-2.amazonaws.com/Support/Notice/20221122145010811001.JPG" alt="딸기" id="ddal2">
+                <span class="fruit-name">딸기</span>
+                <img src="https://elandgroup-s3-prd.s3.ap-northeast-2.amazonaws.com/Support/Notice/20221122145010811001.JPG" alt="딸기" id="ddal1">
+            </li>
+            <li>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtYXOiuOPFimMepQFWt6-d4IYd0TrHuxJ1aw&s" alt="자몽">
+                <span class="fruit-name">자몽</span>
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRtYXOiuOPFimMepQFWt6-d4IYd0TrHuxJ1aw&s" alt="자몽">
+            </li>
+            <li>
+                <img src="https://m.health.chosun.com/site/data/img_dir/2022/09/06/2022090602057_0.jpg" alt="포도">
+                <span class="fruit-name">포도</span>
+                <img src="https://m.health.chosun.com/site/data/img_dir/2022/09/06/2022090602057_0.jpg" alt="포도">
+            </li>
+        </ul>
+
+        <button id="btn1" onclick="fun1()">시작</button>    
+        <button id="btn2" onclick="fun2()">끝</button>
+        <p id="prt1"></p>
+    </article>
+
+    <script>
+        var max =4;
+        var ran1= Math.floor(Math.random()*max);
+
+        function fun1(){
+            document.getElementsByTagName('li')[ran1].style.color='red';
+            if(ran1==0){document.getElementById('prt1').innerHTML="축하합니다 사과 먹";document.getElementById('aap1').style.opacity=1;document.getElementById('aap2').style.opacity=1;}
+            if(ran1==1){document.getElementById('prt1').innerHTML="축하합니다 딸기 먹";document.getElementById('ddal1').style.opacity=1;document.getElementById('ddal2').style.opacity=1;}
+            if(ran1==2){document.getElementById('prt1').innerHTML="축하합니다 자몽 먹";}
+            if(ran1==3){document.getElementById('prt1').innerHTML="축하합니다 포도 먹";}
+        };
+        function fun2(){
+            document.getElementsByTagName('li')[ran1].style.color='black'
+            document.getElementById('prt1').innerHTML="";
+            document.getElementsByClassName('art1').style.opacity=0;
+            ran1= Math.floor(Math.random()*max);
+        };
+    </script>
+</body>
+</html>

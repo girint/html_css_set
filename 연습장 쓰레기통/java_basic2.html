@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+
+
+
+<body>
+    <p id = "yut">yut</p>
+    <script>
+        var memo="너는 바보야";
+        document.write(memo);
+        document.getElementById("yut").innerHTML=memo
+    </script>
+
+    <!-- 실험할꺼야 --> 
+     <script> //실험실패 내가 원하는건 저기 p 태그를 바꾸고 싶었어
+        const box1 =cocument.getElementById("yut");
+        console.log(box1.innerHTML);
+        box1.innerHTML ="<span>ddddd<span>";
+     </script> 
+
+
+    <p id="2"></p>
+    <script>//3대입연산자_누적연산자
+        var x=10;
+        x+=5;
+        document.getElementById("2").innerHTML=x;
+    </script>
+
+
+    <p id="3"></p>
+    <p id="4"></p>
+    <script>//4.증감연산자
+        var wmd =5;
+        wmd++
+        z=wmd
+        document.getElementById("3").innerHTML=wmd;
+        document.getElementById("4").innerHTML=z;
+
+    </script>
+
+    <p id="func" onclick="func1()">난 고양이야</p>
+    <script> //클릭시 변하는거 할꺼야 즉 함수 지정이지
+        function func1(){
+            document.getElementById("func").innerText="강아지뿅";
+        };
+
+    </script>
+
+
+
+    <div id="apple">사과</div>
+    <button id="btn1" onclick="fun1()">1</button>    
+    <button id="btn2">2</button>
+    <button id="btn3">3</button>
+    <button id="btn4">4</button>
+    <script>
+        function fun1(){
+            document.getElementById('apple').style.color='red'
+            document.getElementById('apple').innerText="딸기";
+        };
+
+    </script>
+</body>
+
+
+</html>

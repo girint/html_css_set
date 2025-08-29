@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+
+<head>
+  <meta charset="utf-8">
+  <title></title>
+</head>
+
+<body>
+  <ul>
+    <li>사과</li>
+    <li>수박</li>
+    <li>딸기</li>
+  </ul>
+
+  <button onclick="chc();">click</button>
+  <button id="btn1">click</button>
+  <button onclick="chc1();">click</button>
+
+
+  <script>
+    var a=1;
+    function chc() {
+      
+      a++;
+      if(a%2==0){document.getElementsByTagName('li')[1].style.color = "green"};
+      if(a%2!=0){document.getElementsByTagName('li')[1].style.color = "black" ,a=1};
+    };
+
+    function chc1() {
+      document.getElementsByTagName('li')[2].style.color = "red"
+    }
+
+    document.getElementById('btn1').onclick = function () {
+      chc();
+    }
+
+
+  </script>
+</body>
+
+</html>
